@@ -16,3 +16,9 @@ The design is:
 * Clean and professional
 * Easy to read and navigate
 * Optimized for developer portfolios
+
+## Build and deploy
+
+docker build -t my-portfolio:1.0.0 .
+
+docker run -d --name my-portfolio -p 3080:80 my-portfolio:1.0.0
