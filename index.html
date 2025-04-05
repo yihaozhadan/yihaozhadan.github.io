@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hui Zhou Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
 </head>
 <body class="bg-gray-50">
@@ -29,9 +32,12 @@
     <!-- Header/Hero Section -->
     <header class="bg-gray-900 text-white py-20">
         <div class="container mx-auto px-6">
-            <h1 class="text-4xl font-bold mb-4">Hui Zhou</h1>
-            <p class="text-xl text-gray-300">Senior Software Engineer</p>
-            <p class="mt-4 text-gray-400 max-w-2xl">With professional experience building scalable services and applications since 2015.</p>
+            <div class="flex flex-col items-center md:items-start">
+                <img src="logo.png" alt="Hui Zhou Logo" class="w-32 h-32 mb-6 rounded-full shadow-lg">
+                <h1 class="text-4xl font-bold mb-4">Hui Zhou</h1>
+                <p class="text-xl text-gray-300">Senior Software Engineer</p>
+                <p class="mt-4 text-gray-400 max-w-2xl">With professional experience building scalable services and applications since 2015.</p>
+            </div>
         </div>
     </header>
 
@@ -114,6 +120,22 @@
             <h2 class="text-3xl font-bold mb-8">Websites</h2>
             <div class="grid md:grid-cols-2 gap-8">
                 <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="font-bold text-xl mb-4">QuakeWrap</h3>
+                    <p class="text-gray-600 mb-4">Convert the old QuakeWrap website to a new website.</p>
+                    <div class="flex gap-2">
+                        <a href="https://quakewrap.asia/" class="text-blue-600 hover:underline">Link</a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="font-bold text-xl mb-4">Pano Life</h3>
+                    <p class="text-gray-600 mb-4">Showcase of my personal photography and hobbies.</p>
+                    <div class="flex gap-2">
+                        <a href="https://pano-life.com/" class="text-blue-600 hover:underline">Link</a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
                     <h3 class="font-bold text-xl mb-4">Visual Artisan Floors</h3>
                     <p class="text-gray-600 mb-4">Develop and maintain this website for a flooring company.</p>
                     <div class="flex gap-2">
@@ -155,32 +177,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Projects Section -->
-    <!-- <section class="py-16 bg-white">
-        <div class="container mx-auto px-6">
-            <h2 class="text-3xl font-bold mb-8">Featured Projects</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-gray-50 p-6 rounded-lg">
-                    <h3 class="font-bold text-xl mb-4">Project Name 1</h3>
-                    <p class="text-gray-600 mb-4">Description of your first major project and its impact. Highlight the technologies used and your role.</p>
-                    <div class="flex gap-2">
-                        <a href="#" class="text-blue-600 hover:underline">Demo</a>
-                        <a href="#" class="text-blue-600 hover:underline">GitHub</a>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-50 p-6 rounded-lg">
-                    <h3 class="font-bold text-xl mb-4">Project Name 2</h3>
-                    <p class="text-gray-600 mb-4">Description of your second major project and its impact. Highlight the technologies used and your role.</p>
-                    <div class="flex gap-2">
-                        <a href="#" class="text-blue-600 hover:underline">Demo</a>
-                        <a href="#" class="text-blue-600 hover:underline">GitHub</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
 
     <!-- Contact Section -->
     <section class="py-16 bg-gray-900 text-white">
