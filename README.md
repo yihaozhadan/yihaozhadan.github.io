@@ -19,6 +19,6 @@ The design is:
 
 ## Build and deploy
 
-docker build -t my-portfolio:1.0.1 .
+docker build -t my-portfolio:1.1.0 .
 
-docker run -d --name my-portfolio -p 3080:80 my-portfolio:1.0.1
+docker run -d --name my-portfolio -p 3080:80 my-portfolio:1.1.0
